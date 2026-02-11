@@ -1,0 +1,16 @@
+# Node
+node_modules
+.next
+out
+.env*
+
+# Python
+.venv
+__pycache__
+*.pyc
+
+# Mac
+.DS_Store
+
+# Docker
+db_data
